@@ -5,8 +5,8 @@
 export const ARCHS: Record<number, [string, string, number, number][]> = {
   1: [['클라우드 아키텍처', './img/medevise_cloud.webp', 1600, 1048], ['시스템 아키텍처', './img/medevise_system.webp', 1600, 946]],
   2: [['클라우드 아키텍처', './img/bowwow_cloud.webp', 1081, 856], ['시스템 아키텍처', './img/bowwow_system.webp', 1600, 1076]],
-  3: [['클라우드 아키텍처', './img/hunsu_cloud.webp', 1329, 916], ['시스템 아키텍처', './img/hunsu_system.webp', 1600, 984]],
-  8: [['시스템 아키텍처', './img/hanloop_system.webp', 1600, 900]],
+  4: [['클라우드 아키텍처', './img/hunsu_cloud.webp', 1329, 916], ['시스템 아키텍처', './img/hunsu_system.webp', 1600, 984]],
+  9: [['시스템 아키텍처', './img/hanloop_system.webp', 1600, 900]],
 }
 
 // GC로 사라지지 않도록 참조를 들고 있는다.
